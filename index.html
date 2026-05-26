@@ -1,0 +1,250 @@
+```html
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Muhammad Rama Alfarizi</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        neutral: {
+                            50: '#f9f9f9',
+                            800: '#262626',
+                            900: '#171717',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Transisi halus saat hover */
+        .transition-all {
+            transition-property: all;
+            transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+            transition-duration: 300ms;
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-neutral-50 text-neutral-800 font-sans antialiased selection:bg-red-100 selection:text-red-600">
+
+    <!-- Navigasi -->
+    <nav class="fixed top-0 w-full bg-white/90 backdrop-blur-md z-50 border-b border-red-100">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-xl font-bold text-red-600 flex items-center gap-2">
+                <i data-lucide="layout" class="w-5 h-5"></i>
+                <span class="tracking-tight">Rama Alfarizi</span>
+            </div>
+            <!-- Menu Desktop -->
+            <div class="hidden md:flex space-x-8 text-sm font-semibold uppercase tracking-wider">
+                <a href="#home" class="hover:text-red-600 transition-all">Beranda</a>
+                <a href="#skills" class="hover:text-red-600 transition-all">Keahlian</a>
+                <a href="#experience" class="hover:text-red-600 transition-all">Pengalaman</a>
+                <a href="#blog" class="hover:text-red-600 transition-all">Kontak</a>
+            </div>
+            <!-- Menu Mobile Button -->
+            <button id="menu-btn" class="md:hidden text-neutral-800 hover:text-red-600 focus:outline-none">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+        <!-- Menu Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-red-100 px-6 py-4 space-y-3">
+            <a href="#home" class="block text-sm font-semibold uppercase tracking-wider hover:text-red-600 transition-all">Beranda</a>
+            <a href="#skills" class="block text-sm font-semibold uppercase tracking-wider hover:text-red-600 transition-all">Keahlian</a>
+            <a href="#experience" class="block text-sm font-semibold uppercase tracking-wider hover:text-red-600 transition-all">Pengalaman</a>
+            <a href="#blog" class="block text-sm font-semibold uppercase tracking-wider hover:text-red-600 transition-all">Kontak</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-44 pb-32 overflow-hidden bg-white">
+        <!-- Latar Belakang Gunung Minimalis -->
+        <div class="absolute inset-x-0 bottom-0 z-0 opacity-5 pointer-events-none">
+           <svg viewBox="0 0 1440 320" class="w-full h-auto">
+              <path fill="#dc2626" d="M0,224L120,186.7C240,149,480,75,720,80C960,85,1200,171,1320,213.3L1440,256L1440,320L1320,320C1200,320,960,320,720,320C480,320,240,320,120,320L0,320Z"></path>
+           </svg>
+        </div>
+        
+        <div class="max-w-4xl mx-auto px-6 text-center relative z-10">
+          <h1 class="text-4xl md:text-5xl font-bold text-neutral-900 mb-6 tracking-tight leading-tight">
+            Selamat Datang di Website Saya<br />
+            <span class="text-red-600">(Muhammad Rama Alfarizi)</span>
+          </h1>
+          <p class="text-lg text-neutral-500 leading-relaxed max-w-xl mx-auto mb-10">
+            Halaman ini merupakan portofolio profesional yang memuat ringkasan pengalaman kerja, keterampilan teknis, serta publikasi blog pribadi saya.
+          </p>
+          <div class="flex flex-col sm:flex-row justify-center gap-4">
+            <a href="#experience" class="bg-red-600 text-white px-8 py-3 rounded-lg font-bold hover:bg-red-700 transition-all shadow-lg shadow-red-100 text-sm uppercase tracking-widest text-center">
+              Riwayat Kerja
+            </a>
+            <a href="#blog" class="bg-white border border-neutral-200 px-8 py-3 rounded-lg font-bold hover:border-red-600 transition-all text-sm uppercase tracking-widest text-center">
+              Hubungi Saya
+            </a>
+          </div>
+        </div>
+    </section>
+
+    <!-- Kategori Keahlian (Skills) -->
+    <section id="skills" class="py-24 bg-neutral-50 border-y border-neutral-100">
+        <div class="max-w-6xl mx-auto px-6">
+          <div class="text-center mb-16">
+            <h2 class="text-2xl font-bold uppercase tracking-[0.2em] text-neutral-400 mb-4">Keahlian Utama</h2>
+            <div class="w-12 h-1 bg-red-600 mx-auto"></div>
+          </div>
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+            <!-- Python -->
+            <div class="bg-white p-8 rounded-2xl border border-neutral-100 shadow-sm hover:shadow-md transition-all flex flex-col items-center group">
+                <div class="w-16 h-16 mb-4 transition-transform group-hover:scale-110 duration-300">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python Logo" class="w-full h-full object-contain" onerror="this.src='https://via.placeholder.com/80?text=Python'">
+                </div>
+                <span class="text-xs font-bold uppercase tracking-widest text-neutral-500 group-hover:text-red-600 transition-colors">Python</span>
+            </div>
+            <!-- MikroTik -->
+            <div class="bg-white p-8 rounded-2xl border border-neutral-100 shadow-sm hover:shadow-md transition-all flex flex-col items-center group">
+                <div class="w-16 h-16 mb-4 transition-transform group-hover:scale-110 duration-300">
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/MikroTik_logo.svg" alt="MikroTik Logo" class="w-full h-full object-contain" onerror="this.src='https://via.placeholder.com/80?text=MikroTik'">
+                </div>
+                <span class="text-xs font-bold uppercase tracking-widest text-neutral-500 group-hover:text-red-600 transition-colors">MikroTik</span>
+            </div>
+            <!-- HTML5 -->
+            <div class="bg-white p-8 rounded-2xl border border-neutral-100 shadow-sm hover:shadow-md transition-all flex flex-col items-center group">
+                <div class="w-16 h-16 mb-4 transition-transform group-hover:scale-110 duration-300">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5 Logo" class="w-full h-full object-contain" onerror="this.src='https://via.placeholder.com/80?text=HTML5'">
+                </div>
+                <span class="text-xs font-bold uppercase tracking-widest text-neutral-500 group-hover:text-red-600 transition-colors">HTML5</span>
+            </div>
+            <!-- CSS3 -->
+            <div class="bg-white p-8 rounded-2xl border border-neutral-100 shadow-sm hover:shadow-md transition-all flex flex-col items-center group">
+                <div class="w-16 h-16 mb-4 transition-transform group-hover:scale-110 duration-300">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3 Logo" class="w-full h-full object-contain" onerror="this.src='https://via.placeholder.com/80?text=CSS3'">
+                </div>
+                <span class="text-xs font-bold uppercase tracking-widest text-neutral-500 group-hover:text-red-600 transition-colors">CSS3</span>
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <!-- Pengalaman Kerja -->
+    <section id="experience" class="py-24 bg-white">
+        <div class="max-w-3xl mx-auto px-6">
+          <div class="flex items-center gap-4 mb-16 border-l-4 border-red-600 pl-6">
+            <h2 class="text-3xl font-bold tracking-tight text-neutral-900">Pengalaman Kerja</h2>
+          </div>
+          
+          <div class="space-y-12">
+            <!-- Pengalaman 1 -->
+            <div class="group relative">
+                <div class="flex flex-col md:flex-row md:justify-between mb-2">
+                  <h3 class="text-xl font-bold text-neutral-800 uppercase tracking-wide group-hover:text-red-600 transition-colors">Spesialis Infrastruktur Jaringan</h3>
+                  <span class="text-sm font-bold text-red-600 md:text-right">2021 - Sekarang</span>
+                </div>
+                <p class="text-neutral-500 font-semibold mb-4 text-sm">PT. Teknologi Bangsa</p>
+                <p class="text-neutral-600 text-sm leading-relaxed border-l-2 border-neutral-100 pl-6">Mengelola infrastruktur jaringan dan memastikan optimalisasi sistem komunikasi data perusahaan berjalan dengan efisien.</p>
+            </div>
+            <!-- Pengalaman 2 -->
+            <div class="group relative">
+                <div class="flex flex-col md:flex-row md:justify-between mb-2">
+                  <h3 class="text-xl font-bold text-neutral-800 uppercase tracking-wide group-hover:text-red-600 transition-colors">Junior Web Developer</h3>
+                  <span class="text-sm font-bold text-red-600 md:text-right">2019 - 2021</span>
+                </div>
+                <p class="text-neutral-500 font-semibold mb-4 text-sm">CV. Media Solusi</p>
+                <p class="text-neutral-600 text-sm leading-relaxed border-l-2 border-neutral-100 pl-6">Mengembangkan antarmuka aplikasi web dan melakukan pemeliharaan rutin pada sistem informasi internal.</p>
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <!-- Blog & Kontak -->
+    <section id="blog" class="py-24 bg-neutral-50">
+        <div class="max-w-6xl mx-auto px-6 grid lg:grid-cols-2 gap-16">
+          <!-- Alur Blog -->
+          <div>
+            <h2 class="text-2xl font-bold mb-10 flex items-center gap-3">
+              <i data-lucide="book-open" class="text-red-600"></i> Blog Pribadi
+            </h2>
+            <div class="space-y-8">
+              <!-- Artikel 1 -->
+              <article class="group cursor-pointer">
+                  <time class="text-[10px] font-bold text-neutral-400 uppercase tracking-[0.2em] block mb-2">15 Maret 2024</time>
+                  <h3 class="text-lg font-bold mb-2 group-hover:text-red-600 transition-colors flex items-center justify-between">
+                    Manajemen Jaringan Efektif <i data-lucide="chevron-right" class="w-4 h-4 text-neutral-400 group-hover:text-red-600 transition-all"></i>
+                  </h3>
+                  <p class="text-neutral-600 text-sm leading-relaxed line-clamp-2">Penerapan strategi manajemen jaringan untuk meningkatkan stabilitas konektivitas digital.</p>
+              </article>
+              <!-- Artikel 2 -->
+              <article class="group cursor-pointer">
+                  <time class="text-[10px] font-bold text-neutral-400 uppercase tracking-[0.2em] block mb-2">02 Februari 2024</time>
+                  <h3 class="text-lg font-bold mb-2 group-hover:text-red-600 transition-colors flex items-center justify-between">
+                    Dasar Pengembangan Web Modern <i data-lucide="chevron-right" class="w-4 h-4 text-neutral-400 group-hover:text-red-600 transition-all"></i>
+                  </h3>
+                  <p class="text-neutral-600 text-sm leading-relaxed line-clamp-2">Memahami struktur fundamental dalam membangun aplikasi web yang responsif.</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Kontak & Media Sosial -->
+          <div class="bg-red-600 text-white rounded-3xl p-10 relative shadow-2xl shadow-red-200 overflow-hidden">
+            <!-- Hiasan Gunung di Latar Belakang Kartu -->
+            <div class="absolute bottom-0 right-0 opacity-10 pointer-events-none transform translate-y-1/4">
+              <svg width="240" height="180" viewBox="0 0 200 150">
+                <path d="M0 150 L100 0 L200 150 Z" fill="white" stroke="none"></path>
+              </svg>
+            </div>
+
+            <h2 class="text-2xl font-bold mb-4 relative z-10">Saluran Komunikasi</h2>
+            <p class="text-red-100 text-sm mb-10 leading-relaxed relative z-10">
+              Silakan hubungi saya melalui platform di bawah ini untuk pertanyaan profesional, diskusi karir, atau kerja sama bisnis.
+            </p>
+
+            <!-- Ikon-ikon Sosial Media -->
+            <div class="grid grid-cols-5 gap-4 mb-12 relative z-10">
+              <!-- YouTube -->
+              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="aspect-square bg-white/10 hover:bg-white/20 border border-white/20 rounded-xl flex items-center justify-center transition-all group" title="YouTube">
+                <i data-lucide="youtube" class="w-5 h-5 group-hover:scale-110 transition-transform"></i>
+              </a>
+              <!-- Instagram -->
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="aspect-square bg-white/10 hover:bg-white/20 border border-white/20 rounded-xl flex items-center justify-center transition-all group" title="Instagram">
+                <i data-lucide="instagram" class="w-5 h-5 group-hover:scale-110 transition-transform"></i>
+              </a>
+              <!-- WhatsApp -->
+              <a href="https://wa.me/628123456789" target="_blank" rel="noopener noreferrer" class="aspect-square bg-white/10 hover:bg-white/20 border border-white/20 rounded-xl flex items-center justify-center transition-all group" title="WhatsApp">
+                <i data-lucide="message-circle" class="w-5 h-5 group-hover:scale-110 transition-transform"></i>
+              </a>
+              <!-- LinkedIn -->
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="aspect-square bg-white/10 hover:bg-white/20 border border-white/20 rounded-xl flex items-center justify-center transition-all group" title="LinkedIn">
+                <i data-lucide="linkedin" class="w-5 h-5 group-hover:scale-110 transition-transform"></i>
+              </a>
+              <!-- TikTok -->
+              <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="aspect-square bg-white/10 hover:bg-white/20 border border-white/20 rounded-xl flex items-center justify-center transition-all group font-black text-[10px]" title="TikTok">
+                TIKTOK
+              </a>
+            </div>
+
+            <!-- Tombol Interaksi Cepat WhatsApp -->
+            <button id="whatsapp-btn" class="w-full bg-white text-red-600 py-4 rounded-xl font-bold flex items-center justify-center gap-3 hover:bg-red-50 transition-all shadow-lg text-sm uppercase tracking-widest relative z-10">
+              Hubungi via WhatsApp <i data-lucide="send" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white py-12 border-t border-neutral-100">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+          <p class="text-[10px] font-bold text-neutral-400 uppercase tracking-[0.3em]">
+            © 2026 Muhammad Rama Alfarizi • Portofolio Profesional
+          </p>
+        </div>
+    </footer>
+
+    <!-- Toast /
+
+```
+            
